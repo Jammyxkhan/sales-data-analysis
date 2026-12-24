@@ -1,0 +1,42 @@
+{
+  "dataset": "synthetic (generate_data.py, seed=42)",
+  "total_orders": 5000,
+  "total_revenue_inr": 44866102.47,
+  "average_order_value_inr": 8973.22,
+  "revenue_by_category_inr": {
+    "Electronics": 31833217.47,
+    "Home & Kitchen": 5073356.16,
+    "Clothing": 4050073.54,
+    "Sports": 3310698.54,
+    "Books": 598756.76
+  },
+  "revenue_by_region_inr": {
+    "South": 12785140.57,
+    "North": 12628780.15,
+    "West": 9217844.4,
+    "East": 5916678.34,
+    "Central": 4317659.01
+  },
+  "revenue_by_channel_inr": {
+    "Online": 30517478.28,
+    "Retail": 14348624.19
+  },
+  "monthly_revenue_inr": {
+    "2025-01": 2860027.38,
+    "2025-02": 2966663.17,
+    "2025-03": 3247780.06,
+    "2025-04": 3036802.18,
+    "2025-05": 2764066.27,
+    "2025-06": 2306608.83,
+    "2025-07": 3330876.7,
+    "2025-08": 3833573.61,
+    "2025-09": 3591417.29,
+    "2025-10": 6386281.87,
+    "2025-11": 6077185.61,
+    "2025-12": 4464819.5
+  },
+  "top_category": "Electronics",
+  "top_region": "South",
+  "best_month": "2025-10",
+  "online_share_pct": 68.0
+}
